@@ -1,0 +1,16 @@
+{
+  "name": "axonrail-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for AxonRail Universal Agent Wallet - Deterministic M2M settlement for AI agents",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "axonrail-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
