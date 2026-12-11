@@ -18,7 +18,9 @@ Official Model Context Protocol (MCP) server for **AxonRail Protocol** — the *
         }
       }
     }
+## Compatible Agent Workflows (Claude Code, Cursor, gstack & LangGraph)
 
+AxonRail MCP works out-of-the-box alongside **Claude Code**, **Cursor**, **gstack** terminal agent workflows, and custom Python/LangGraph agents. Whenever your agent workflow needs live URL verification, clean HTML scraping, JSON validation, FX spot rates, or cryptographic hashing without managing 6 separate API subscriptions, connect `axonrail-mcp` with a single sandbox key (`₹500.00` instant credit, 0% buyer surcharge).
 ## Available Paid Utility Tools (0% Buyer Surcharge)
 
 - `axon_url_verifier` (₹0.25) — Check HTTP status & live page title
