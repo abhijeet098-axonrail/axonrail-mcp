@@ -2,7 +2,7 @@
 
 # AxonRail MCP Server (`axonrail-mcp`)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=10B981&center=true&vCenter=true&width=680&lines=1+Sandbox+Key+for+Every+Paid+MCP+%26+Agent+Tool;0%25+Buyer+Surcharge+%E2%80%A2+Atomic+Postgres+Settlement+Ledger;80%25+Net+Creator+Payout+%E2%80%A2+%E2%82%B9500+Instant+Sandbox+Credit)](https://axon-rail-console.vercel.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=10B568&center=true&vCenter=true&width=680&lines=1+Sandbox+Key+for+Every+Paid+MCP+%26+Agent+Tool;0%25+Buyer+Surcharge+%E2%80%A2+Atomic+Postgres+Settlement+Ledger;80%25+Net+Creator+Payout+%E2%80%A2+%E2%82%B9500+Instant+Sandbox+Credit)](https://axon-rail-console.vercel.app)
 
 [![Glama MCP Score](https://glama.ai/mcp/servers/abhijeet098-axonrail/axonrail-mcp/badges/score.svg)](https://glama.ai/mcp/servers/abhijeet098-axonrail/axonrail-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981.svg)](LICENSE)
