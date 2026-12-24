@@ -1,12 +1,12 @@
-FROM node:20-slim
+FROM node:20-alpine
 
 WORKDIR /app
 
 COPY package*.json ./
-RUN npm install --omit=dev
+RUN npm install --omit=dev --ignore-scripts
 
-COPY . .
+COPY index.js LICENSE README.md SECURITY.md ./
 
-ENV AXONRAIL_API_KEY="axr_test_demo"
+USER node
 
 CMD ["node", "index.js"]
